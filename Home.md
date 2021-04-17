@@ -1,5 +1,5 @@
-# PolkaSynthetics
-Platform for synthetic derivatives on Polkadot/Acala
+# Perpetuals
+Platform for perpetuals using Substrate
 
 # How it works
 I will describe below the design proposal. I assume an asset AA.
